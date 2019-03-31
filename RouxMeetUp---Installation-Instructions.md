@@ -6,5 +6,7 @@ https://help.github.com/en/articles/connecting-to-github-with-ssh
 
 Mongo DB Install
 https://linuxize.com/post/how-to-install-mongodb-on-centos-7/
+https://www.youtube.com/watch?v=-00ZOpBR4ys
+
 
 
