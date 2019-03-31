@@ -1,0 +1,10 @@
+Welcome to the RouxMeetUps wiki!
+
+Git Commands:
+Connecting to GitHub with SSH
+https://help.github.com/en/articles/connecting-to-github-with-ssh
+
+Mongo DB Install
+https://linuxize.com/post/how-to-install-mongodb-on-centos-7/
+
+
