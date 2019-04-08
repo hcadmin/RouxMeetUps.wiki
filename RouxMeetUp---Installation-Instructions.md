@@ -17,4 +17,8 @@ https://www.youtube.com/watch?v=-00ZOpBR4ys
 Mongo Client Driver
 https://mongodb.github.io/node-mongodb-native/
 
+Various Mongo CRUD operations samples
+https://mongodb.github.io/node-mongodb-native/api-generated/db.html
+
+
 
